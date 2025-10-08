@@ -1,0 +1,1 @@
+Gere uma logo para um podcast sobre novidades na área de tecnologia
